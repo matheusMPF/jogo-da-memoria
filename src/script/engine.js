@@ -93,7 +93,7 @@ const handleStartTimer = () => {
 
     timerStarted = true;
 
-    setInterval(() => {
+    interval = setInterval(() => {
         seconds += 1
         handleUpdateElementTimer()
 
@@ -125,8 +125,9 @@ function checkMatch(){
 
     openCards = [];
 
-    if(document.querySelector("boxMatch").length === emojis.length){
-        alert("Parabéns, você venceu!")
+    if(document.querySelectorAll(".boxMatch").length === emojis.length){
+        clearInterval(interval);
+        alert("Parabéns, você venceu!");    
     }
 }
 

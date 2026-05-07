@@ -40,6 +40,12 @@ Este projeto foi desenvolvido com foco em fortalecer conhecimentos de:
 2. Encontre os pares iguais
 3. Complete o tabuleiro no menor tempo e com menos tentativas possíveis
 
+## 🌐 Acesse o projeto
+
+Você pode acessar e jogar através do link abaixo:
+
+🔗 [Clique aqui para jogar](https://matheusmpf.github.io/jogo-da-memoria/)
+
 ## 📸 Preview
 
 <img width="100%" alt="preview do jogo da memória" src="./src//Image/preview.png" />
